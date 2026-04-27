@@ -83,10 +83,7 @@ function App() {
         <div className="logo">
           🎬 <span>REACTFILMES</span>
         </div>
-        <p style={{ color: '#bbb', marginTop: '8px' }}>
-          Busque filmes e séries usando a API IMDb
-        </p>
-      </header>
+            </header>
 
       {/* Barra de busca */}
       <div className="search-bar">
